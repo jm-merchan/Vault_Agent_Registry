@@ -1,5 +1,9 @@
 # Lumen · Vault Agent Registry
 
+> **En profundidad.** Este laboratorio entra en el detalle de la configuración, notebook a notebook, y acompaña al
+> [artículo de merchan.info](https://merchan.info/es/articulos/vault-agent-registry/). La primera aproximación, con una
+> demo completa, está en [Agentic_IAM_Vault](https://github.com/jm-merchan/Agentic_IAM_Vault).
+
 La serie reúne diez notebooks y un portal bilingüe para explorar las decisiones de Vault. Alice prepara solicitudes, Bob consulta sus datos protegidos y un Validador independiente aprueba por CIBA. El instalador usa las mismas celdas que el recorrido manual. El entorno de esta entrega es macOS con Podman, un perfil Minikube exclusivo y acceso directo a OpenAI.
 
 ## Arranque
